@@ -3,7 +3,7 @@
 I'm a Computer Science master's student at **Northeastern University** in Boston. Before grad school, I spent three years as a data engineer building data pipelines on AWS. I'm now looking for **2027 software and data engineering internships and co-ops**, especially in healthcare.
 
 ### Recent work
-- **Prior Authorization AI Agent** · NU Launch Labs *(Private team repo)*
+- **Prior Authorization AI Agent** · NU Launch Labs
 
   Our team built an AI agent that prepares prior-authorization requests for outpatient lower-back MRI, using synthetic patient data. An LLM extracts quoted evidence from the chart, code makes the recommendation, and a nurse reviews every result. I built the deterministic Python policy engine that serves as the decision step: it checks the evidence against the insurer's policy and recommends approve, needs more info, or deny, and missing evidence never leads to a denial. I also encoded the policy as a JSON rulebook (3 gates, 10 criteria, 72 evidence types) with its own JSON Schema, and built and tested an MCP server for it. The team's agent decided 43 of 47 unseen test cases correctly, and my engine matched an independent answer key on all 16 development cases.
   
