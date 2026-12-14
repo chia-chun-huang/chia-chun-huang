@@ -1,6 +1,6 @@
 # Hi, I'm Chia
 
-I'm a Computer Science master's student at **Northeastern University** in Boston. Before grad school, I spent three years as a data engineer building data pipelines on AWS. I'm now looking for **2027 software and data engineering internships and co-ops**, especially in healthcare.
+I'm a Computer Science master's student at **Northeastern University** in Boston. Before grad school, I spent three years as a data engineer building data pipelines on AWS. I joined the master's program to deepen my skills in designing and building scalable, secure systems for big data processing and analysis. As more organizations collect data at scale and move their systems to the cloud, I'm strengthening my foundation in modern database design and cloud computing. I'm now looking for **2027 software and data engineering internships and co-ops**, especially in healthcare.
 
 ### Recent work
 - **Prior Authorization AI Agent** · NU Launch Labs
